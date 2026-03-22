@@ -119,9 +119,7 @@ export function parseTokensToNodes(tokens: Token[]) {
   //remember to remove beingProcessed from the end result
   return { nodes, unclosed: stack.slice(),unopened:stackUnopened.slice() };
 }
-export function createAST(){
 
-}
 
 
 

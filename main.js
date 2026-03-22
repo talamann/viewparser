@@ -4,7 +4,6 @@ import fs from "node:fs"
 import { parseTokensToNodes } from "./parser.ts";
 const input = fs.readFileSync("test.html").toString();
 console.log(lexer(input));
-//console.log(createAST(lexer(input)));
 console.log(parseTokensToNodes(lexer(input)));
 //current issues:
 //cant detect unopen tag - closing tag 

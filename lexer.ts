@@ -23,7 +23,6 @@ function isAlphaNumOrDash(c: string) {
 //lexer rules < means open tag, unquoted letters until whitespace
 //2nd iteration is going to have CDATA support
 function lexer(input : string){
-    console.time("lex time");
     let state = null;
     let  tokens : Token[] = [];
     let  buffer : string[] = [];
@@ -96,7 +95,6 @@ function lexer(input : string){
         
     }    
     tokens.push(makeToken(TokenType.EOF,'EOF',line,col));
-    console.timeEnd("lex time");
     return tokens;
 }
 
